@@ -1,0 +1,35 @@
+Welcome to the fw-nrfconnect-nrf wiki!
+
+* Asset tracker
+  * Cloud
+    * [x] MQTT Cloud library
+      * [ ] Enable TLS
+      * MQTT Cloud server hostname `mqtt.thing.zone`
+      * MQTT server port `1883`
+      * Amount of entries in the application subscription list `2`
+      * [x] Subscribe to get accepted shadow topic, things/<thing-name>/shadow/get/accepted
+      * [x] Subscribe to update accepted shadow topic, things/<thing-name>/shadow/update/accepted
+      * [x] Enable polling on MQTT socket in MQTT Cloud backend
+  * Environment sensors
+    * [x] Use Bosch BME680 BSEC lib
+    * Interval in seconds for sending environment data `15`
+* Zephyr Kernel
+  * Modules
+    * Nordic nRF Connect
+      * Networking
+        * Application protocols
+          * [ ] nRF Cloud library
+          * [ ] AWS Jobs library
+          * [ ] AWS Jobs FOTA library
+      * Libraries
+        * [x] nRF91 LTE Link control library
+          * Band lock mask bit string `0000000010000000000000000000`
+          * PSM setting requested periodic TAU `00100100`
+        * [x] SUPL Client library
+  * Networking
+    * Link layer and IP networking support
+      * Network Protocols
+        * [x] MQTT Clean Session Flag.
+  * Random subsystem
+    * Random generator
+      * [x] Use Xoroshiro128+ as PRNG
