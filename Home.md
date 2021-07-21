@@ -2,6 +2,7 @@ Welcome to the fw-nrfconnect-nrf wiki!
 
 `west build -b thingy91_nrf9160ns -t menuconfig`
 
+* Downlaod bsec_1-4-8-0_generic_release.zip and nrf9160_libsupl-v0.7.0-809cb2e.zip from drive/ASE/21/project
 * Asset tracker
   * Cloud
     * [x] MQTT Cloud library
