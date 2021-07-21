@@ -41,3 +41,7 @@ Welcome to the fw-nrfconnect-nrf wiki!
     * Random Number Generators
       * Random generator
         * [x] Use Xoroshiro128+ as PRNG
+# Flash
+- downlaod nrfjprog from https://www.nordicsemi.com/Products/Development-tools/nRF-Command-Line-Tools/Download#infotabs
+- west flash --erase
+- west flash
