@@ -1,5 +1,9 @@
 Welcome to the fw-nrfconnect-nrf wiki!
 
+# cloning
+- clone this project
+- branch change: git checkout ase2021
+
 `west build -b thingy91_nrf9160ns -t menuconfig`
 
 # download files
