@@ -8,7 +8,8 @@ Welcome to the fw-nrfconnect-nrf wiki!
 
 # download files
 * Downlaod bsec_1-4-8-0_generic_release.zip and nrf9160_libsupl-v0.7.0-809cb2e.zip from drive/ASE/21/project
-*  `mv bsec_1-4-8-0_generic_release/  nrf/ext` and `mv supl  /Users/mouradk/gn/ncs/nrf/ext/lib/bin/`
+*  `mv bsec_1-4-8-0_generic_release/  nrf/ext` 
+*  mkdir /lib/bin/  and `mv supl  /Users/mouradk/gn/ncs/nrf/ext/lib/bin/`
 
 # config
 * Asset tracker
