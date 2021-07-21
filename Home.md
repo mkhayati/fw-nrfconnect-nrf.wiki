@@ -1,5 +1,7 @@
 Welcome to the fw-nrfconnect-nrf wiki!
 
+`west build -b thingy91_nrf9160ns -t menuconfig`
+
 * Asset tracker
   * Cloud
     * [x] MQTT Cloud library
