@@ -22,7 +22,7 @@ Welcome to the fw-nrfconnect-nrf wiki!
     * Interval in seconds for sending environment data `15`
 * Zephyr Kernel
   * Modules
-    * Nordic nRF Connect
+    * nrf/Nordic nRF Connect
       * Networking
         * Application protocols
           * [ ] nRF Cloud library
@@ -30,13 +30,14 @@ Welcome to the fw-nrfconnect-nrf wiki!
           * [ ] AWS Jobs FOTA library
       * Libraries
         * [x] nRF91 LTE Link control library
-          * Band lock mask bit string `0000000010000000000000000000`
-          * PSM setting requested periodic TAU `00100100`
+          * SET Band lock mask bit string To  `0000000010000000000000000000`
+          * SET PSM setting requested periodic TAU To `00100100`
         * [x] SUPL Client library
-  * Networking
-    * Link layer and IP networking support
-      * Network Protocols
-        * [x] MQTT Clean Session Flag.
-  * Random subsystem
-    * Random generator
-      * [x] Use Xoroshiro128+ as PRNG
+  * Sub Systems and OS Services
+    * Networking
+      * Link layer and IP networking support
+        * Network Protocols
+          * [x] MQTT Clean Session Flag.
+    * Random Number Generators
+      * Random generator
+        * [x] Use Xoroshiro128+ as PRNG
