@@ -12,7 +12,7 @@ Welcome to the fw-nrfconnect-nrf wiki!
       * [x] Subscribe to get accepted shadow topic, things/<thing-name>/shadow/get/accepted
       * [x] Subscribe to update accepted shadow topic, things/<thing-name>/shadow/update/accepted
       * [x] Enable polling on MQTT socket in MQTT Cloud backend
-  * Environment sensors
+  * Enable environment sensing in Asset Tracker
     * [x] Use Bosch BME680 BSEC lib
     * Interval in seconds for sending environment data `15`
 * Zephyr Kernel
