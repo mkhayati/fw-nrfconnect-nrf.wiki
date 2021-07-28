@@ -4,6 +4,9 @@ Welcome to the fw-nrfconnect-nrf wiki!
 - clone this project
 - branch change: git checkout ase2021
 
+cd /Users/mouradk/gn/ncs/mkh_thingy/applications/asset_tracker
+
+
 `west build -b thingy91_nrf9160ns -t menuconfig`
 
 `west build -b thingy91_nrf9160ns`
