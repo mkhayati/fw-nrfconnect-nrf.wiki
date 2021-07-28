@@ -60,8 +60,16 @@ west build -b thingy91_nrf9160ns
 
 # Configure devices with credentials
 
+```
+cd /Users/mouradk/gn/ncs
+source zephyr/zephyr-env.sh
+```
 
-`west build -b thingy91_nrf9160ns -t menuconfig`
+
+```
+cd /Users/mouradk/gn/ncs/mkh_thingy/applications/asset_tracker
+west build -b thingy91_nrf9160ns -t menuconfig
+```
 
 Replace port_number with the group port number and the username and the password with the group credentials
 * Asset tracker
