@@ -1,6 +1,6 @@
 Welcome to the fw-nrfconnect-nrf wiki!
 
-# cloning
+# Cloning
 - clone this project
 - branch change: git checkout ase2021
 
@@ -53,3 +53,20 @@ Welcome to the fw-nrfconnect-nrf wiki!
 - downlaod nrfjprog from https://www.nordicsemi.com/Products/Development-tools/nRF-Command-Line-Tools/Download#infotabs
 - west flash --erase
 - west flash
+
+# Configure devices with credentials
+
+
+`west build -b thingy91_nrf9160ns -t menuconfig`
+
+Replace port_number with the group port number and the username and the password with the group credentials
+* Asset tracker
+  * Cloud
+    * [x] MQTT Cloud library
+      * MQTT server port `port_number`
+      *  Enable MQTT Cloud authentication
+         * username
+         * Password
+
+
+
