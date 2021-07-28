@@ -82,7 +82,11 @@ Replace port_number with the group port number (from https://gist.github.com/Dur
 
 # Flash
 - downlaod nrfjprog from https://www.nordicsemi.com/Products/Development-tools/nRF-Command-Line-Tools/Download#infotabs
-- west flash --erase
-- west flash
+
+```
+west flash --erase
+west flash
+```
+
 
 
