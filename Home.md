@@ -57,7 +57,7 @@ west build -b thingy91_nrf9160ns
     * Random Number Generators
       * Random generator
         * [x] Use Xoroshiro128+ as PRNG
-
+    *  Static client id --> new_device name 
 # Configure New Device
 
 ```
