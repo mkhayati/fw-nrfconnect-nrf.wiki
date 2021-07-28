@@ -71,7 +71,7 @@ cd /Users/mouradk/gn/ncs/mkh_thingy/applications/asset_tracker
 west build -b thingy91_nrf9160ns -t menuconfig
 ```
 
-Replace port_number with the group port number and the username and the password with the group credentials
+Replace port_number with the group port number (from https://gist.github.com/DurandA/772cb93f324ec89244c1171d1b3bca40) and the username and the password with the group credentials
 * Asset tracker
   * Cloud
     * [x] MQTT Cloud library
