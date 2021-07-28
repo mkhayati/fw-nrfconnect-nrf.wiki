@@ -6,6 +6,9 @@ Welcome to the fw-nrfconnect-nrf wiki!
 
 `west build -b thingy91_nrf9160ns -t menuconfig`
 
+`west build -b thingy91_nrf9160ns`
+
+
 # download files
 * Downlaod bsec_1-4-8-0_generic_release.zip and nrf9160_libsupl-v0.7.0-809cb2e.zip from Gdrive/ASE21/project/libraries
 *  `mv bsec_1-4-8-0_generic_release/  nrf/ext` 
