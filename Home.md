@@ -86,6 +86,8 @@ Replace port_number with the group port number (from https://gist.github.com/mkh
 ```
 west flash --erase
 west flash
+mosquitto_sub -t 'things/+/shadow/update' -v -h 163.172.151.151 -p 1893 -u red -P p4ssw0rd
+
 ```
 
 
