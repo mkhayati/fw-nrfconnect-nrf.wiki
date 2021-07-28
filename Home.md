@@ -1,8 +1,8 @@
 Welcome to the fw-nrfconnect-nrf wiki!
 
-# Cloning
+# Clone Repo
 - clone this project
-- branch change: git checkout ase2021
+- branch change: `git checkout ase2021`
 
 
 ```
@@ -17,7 +17,7 @@ west build -b thingy91_nrf9160ns
 ```
 
 
-# download files
+# Download files
 * Downlaod bsec_1-4-8-0_generic_release.zip and nrf9160_libsupl-v0.7.0-809cb2e.zip from Gdrive/ASE21/project/libraries
 *  `mv bsec_1-4-8-0_generic_release/  nrf/ext` 
 *  mkdir /lib/bin/  and `mv supl  /Users/mouradk/gn/ncs/nrf/ext/lib/bin/`
