@@ -79,6 +79,7 @@ Replace port_number with the group port number (from https://gist.github.com/mkh
       *  Enable MQTT Cloud authentication
          * username
          * Password
+      *  Static client id --> red-1
 
 # Flash
 - downlaod nrfjprog from https://www.nordicsemi.com/Products/Development-tools/nRF-Command-Line-Tools/Download#infotabs
