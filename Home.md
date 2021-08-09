@@ -57,7 +57,7 @@ west build -b thingy91_nrf9160ns
     * Random Number Generators
       * Random generator
         * [x] Use Xoroshiro128+ as PRNG
-# Configure New Device
+# Configure New Device (Step #2)
 
 ```
 cd /Users/mouradk/gn/ncs
